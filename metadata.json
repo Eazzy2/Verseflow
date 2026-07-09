@@ -1,0 +1,6 @@
+{
+  "name": "VerseFlow",
+  "description": "A calm, elegant, and unified daily productivity hub combining a smart planner, customizable Pomodoro timer, task manager, habit tracker, and goal overview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
